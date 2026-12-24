@@ -1,38 +1,39 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Rakesh Kumar — Full-Stack & Systems Software Engineer" src="./assets/banner-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Rakesh Kumar — Software Engineer · Backend &amp; Developer Tooling" src="./assets/header-light.svg" width="100%" />
 </picture>
 
-<p align="left">
-  I build reliable backend services, fast developer CLIs, and full-stack web applications. Currently sharpening my systems programming fundamentals in <strong>Go</strong> and <strong>C</strong> while building practical, self-hosted tools and scalable APIs.
-</p>
+Software engineer focused on **backend systems**, **developer tooling**, and **full-stack web applications**. I care about clear architectures, fast local feedback loops, and tools that work cleanly out of the box.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/rakeshkumar1324"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rakesh.kumar.132457@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-4F46E5?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
-</p>
+Alongside day-to-day engineering work in private repositories, I use this space for personal CLI utilities, backend templates, web experiments, and my reproducible Linux setup.
+
+[Resume](https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rakeshkumar1324) &nbsp;·&nbsp; [rakesh.kumar.132457@gmail.com](mailto:rakesh.kumar.132457@gmail.com)
 
 ---
 
-### Featured Projects
+### Selected Work
 
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| [**clipforge**](https://github.com/RakeshKumar132457/clipforge) `CLI` | Single-binary video utility CLI & local web studio — trim, merge, compress presets (Discord/WhatsApp/720p), palette-optimized GIFs, audio extraction, thumbnails, and expiring share pages. | `Go` `FFmpeg` `SQLite` `Docker` |
-| [**orderly**](https://github.com/RakeshKumar132457/orderly) · [Live](https://orderly-mocha.vercel.app) | Full-stack operations platform for managing work orders, contractors, and billing workflows with REST API documentation. | `Angular 19` `Node.js` `TypeScript` `Prisma` `MongoDB` |
-| [**jodhpur-tour-guide**](https://github.com/RakeshKumar132457/jodhpur-tour-guide) | Modern travel and cultural guide web app for Jodhpur with smooth scroll animations and responsive galleries. | `Next.js` `React` `TypeScript` `GSAP` `Swiper` |
-| [**quiz-drive**](https://github.com/RakeshKumar132457/quiz-drive) | Browser-based car racing quiz game paired with interactive custom report visualizations. | `TypeScript` `Vite` `Chart.js` |
-| [**dotfiles**](https://github.com/RakeshKumar132457/dotfiles) `Env` | Custom Linux terminal & editor environment tuned for keyboard-first development. | `Neovim` `Lua` `tmux` `Zsh` |
+- **[clipforge](https://github.com/RakeshKumar132457/clipforge)** — `Go` `FFmpeg` `SQLite` `OpenAPI` `Docker`<br />
+  Single-binary video utility CLI and optional local web studio (`clipforge serve`). Handles trimming, merging, Discord/WhatsApp/720p compression presets, 2-pass palette GIFs, audio extraction, thumbnails, expiring local share pages, and an embedded Swagger UI.
+
+- **[go-app](https://github.com/RakeshKumar132457/go-app)** — `Go` `PostgreSQL` `Makefile`<br />
+  Layered Go REST API template organized around handlers, services, repositories, composable middleware chains, PostgreSQL migrations, and a `Makefile` dev/test workflow.
+
+- **[quiz-drive](https://github.com/RakeshKumar132457/quiz-drive)** — `TypeScript` `Vite` `Chart.js`<br />
+  Modular TypeScript browser app pairing an interactive car-racing quiz game with a configurable Chart.js reporting and CSV export module.
+
+- **[dotfiles](https://github.com/RakeshKumar132457/dotfiles)** — `Lua` `Neovim` `Zsh` `tmux` `GNU Stow`<br />
+  Distro-independent Linux terminal and editor environment managed with GNU Stow — Neovim 0.12+, Zsh, tmux, Zellij, Starship, Kitty/WezTerm, and `clangd` with automatic first-run plugin and LSP bootstrapping.
 
 ---
 
-### Tech Stack
+### Stack
 
-| Layer | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111) ![Rust](https://img.shields.io/badge/Rust-181717?style=flat-square&logo=rust&logoColor=white) |
-| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-181717?style=flat-square&logo=express&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-181717?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Data & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111) |
+| **Languages** | Go · TypeScript · JavaScript · C · Rust |
+| **Backend** | Node.js · NestJS · Express · REST · GraphQL |
+| **Frontend** | React · Next.js · Tailwind CSS · Vite |
+| **Data** | PostgreSQL · MySQL · MongoDB · SQLite · Redis |
+| **Infra & Tools** | Linux · Docker · Google Cloud · Git · Neovim · tmux |
