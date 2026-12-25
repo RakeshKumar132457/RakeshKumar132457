@@ -1,0 +1,73 @@
+<svg width="720" height="58" viewBox="0 0 720 58" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Backend architecture pipeline: Client to API/GraphQL to Queue/Workers to DB/Cache">
+  <style>
+    .lbl {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    @keyframes flow {
+      0%   { transform: translateX(0px);  opacity: 0; }
+      14%  { opacity: 1; }
+      86%  { opacity: 1; }
+      100% { transform: translateX(58px); opacity: 0; }
+    }
+
+    .pkt1 { animation: flow 2.8s linear 0s infinite; }
+    .pkt2 { animation: flow 2.8s linear 0.9s infinite; }
+    .pkt3 { animation: flow 2.8s linear 1.8s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pkt1, .pkt2, .pkt3 {
+        animation: none !important;
+        opacity: 0.75 !important;
+        transform: translateX(29px) !important;
+      }
+    }
+  </style>
+
+  <!-- Connecting tracks (3 equal 64px spans) -->
+  <line x1="140" y1="29" x2="204" y2="29" stroke="#d0d7de" stroke-width="1.25" stroke-dasharray="3 3" />
+  <line x1="328" y1="29" x2="392" y2="29" stroke="#d0d7de" stroke-width="1.25" stroke-dasharray="3 3" />
+  <line x1="516" y1="29" x2="580" y2="29" stroke="#d0d7de" stroke-width="1.25" stroke-dasharray="3 3" />
+
+  <!-- Subtle directional chevrons -->
+  <path d="M 196 25.5 L 200.5 29 L 196 32.5" stroke="#8c959f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 384 25.5 L 388.5 29 L 384 32.5" stroke="#8c959f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 572 25.5 L 576.5 29 L 572 32.5" stroke="#8c959f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Animated signal packets -->
+  <g class="pkt1">
+    <circle cx="143" cy="29" r="5.5" fill="#0969da" opacity="0.2" />
+    <circle cx="143" cy="29" r="2.6" fill="#0969da" />
+  </g>
+  <g class="pkt2">
+    <circle cx="331" cy="29" r="5.5" fill="#8250df" opacity="0.2" />
+    <circle cx="331" cy="29" r="2.6" fill="#8250df" />
+  </g>
+  <g class="pkt3">
+    <circle cx="519" cy="29" r="5.5" fill="#1a7f37" opacity="0.2" />
+    <circle cx="519" cy="29" r="2.6" fill="#1a7f37" />
+  </g>
+
+  <!-- Node 1: CLIENT -->
+  <rect x="16" y="13" width="124" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <circle cx="31" cy="29" r="3" fill="#0969da" />
+  <text x="83" y="33" text-anchor="middle" class="lbl" fill="#1f2328">CLIENT</text>
+
+  <!-- Node 2: API / GQL -->
+  <rect x="204" y="13" width="124" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <circle cx="219" cy="29" r="3" fill="#0550ae" />
+  <text x="271" y="33" text-anchor="middle" class="lbl" fill="#1f2328">API / GQL</text>
+
+  <!-- Node 3: PUB / SUB -->
+  <rect x="392" y="13" width="124" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <circle cx="407" cy="29" r="3" fill="#8250df" />
+  <text x="460" y="33" text-anchor="middle" class="lbl" fill="#1f2328">PUB / SUB</text>
+
+  <!-- Node 4: DB / CACHE -->
+  <rect x="580" y="13" width="124" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <circle cx="595" cy="29" r="3" fill="#1a7f37" />
+  <text x="647" y="33" text-anchor="middle" class="lbl" fill="#1f2328">DB / CACHE</text>
+</svg>

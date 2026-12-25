@@ -81,8 +81,8 @@
     <text x="234" y="22" class="mono bar" fill="#8b949e">2:zsh</text>
 
     <!-- Right tmux status -->
-    <circle cx="606" cy="18" r="3.5" fill="#3fb950" class="live-dot" />
-    <text x="704" y="22" text-anchor="end" class="mono bar" fill="#8b949e">gurgaon · IN</text>
+    <circle cx="574" cy="18" r="3.5" fill="#3fb950" class="live-dot" />
+    <text x="704" y="22" text-anchor="end" class="mono bar" fill="#8b949e">nvim 0.12 · linux</text>
 
     <!-- Authentic Neovim cursorline highlight on line 10 -->
     <rect x="0" y="233" width="720" height="21" fill="#161b22" opacity="0.85" />
@@ -111,8 +111,8 @@
     <text x="70" y="102" class="mono code l3"><tspan class="kw">var</tspan><tspan class="id"> Profile </tspan><tspan class="punc">=</tspan><tspan class="ty"> Engineer</tspan><tspan class="punc">{</tspan></text>
 
     <g class="l4">
-      <text x="102" y="123" class="mono code fld">Now:</text>
-      <text x="188" y="123" class="mono code"><tspan class="str">"Software Engineer @ CarDekho"</tspan><tspan class="punc">,</tspan></text>
+      <text x="102" y="123" class="mono code fld">Role:</text>
+      <text x="188" y="123" class="mono code"><tspan class="str">"Full-Stack &amp; Backend Systems Engineer"</tspan><tspan class="punc">,</tspan></text>
     </g>
 
     <g class="l5">
@@ -158,8 +158,8 @@
     <text x="106" y="291" text-anchor="middle" class="mono bar" fill="#7ee787">main</text>
     <text x="144" y="291" class="mono bar" fill="#e6edf3">rakesh.go</text>
 
-    <!-- Right lualine metadata -->
-    <text x="704" y="291" text-anchor="end" class="mono bar" fill="#8b949e">utf-8  │  go  │  10:2</text>
+    <!-- Auto-updated lualine metadata (updated by scripts/update_statusline.py) -->
+    <text id="statusline-meta" x="704" y="291" text-anchor="end" class="mono bar" fill="#8b949e">latest: clipforge  │  go  │  10:2</text>
   </g>
 
   <!-- Outer window border -->
