@@ -1,23 +1,29 @@
-<svg width="395" height="114" viewBox="0 0 395 114" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="go-app: Layered Go REST starter: handlers, services, middleware chains &amp; PostgreSQL migrations.">
+<svg width="394" height="142" viewBox="0 0 394 142" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="go-app: Layered Go REST API starter with clean handlers, services, middleware chains &amp; Postgres migrations.">
   <defs>
-    <clipPath id="c-clip">
-      <rect x="0.5" y="0.5" width="394" height="113" rx="10" />
-    </clipPath>
+    <clipPath id="btc-2"><rect x="0.5" y="0.5" width="393" height="141" rx="16" /></clipPath>
+    <radialGradient id="btg-2" cx="92%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#131924" stop-opacity="0" />
+    </radialGradient>
   </defs>
-  <g clip-path="url(#c-clip)">
-    <rect x="0" y="0" width="395" height="114" fill="#0d1117" />
-    <rect x="0" y="0" width="395" height="29" fill="#161b22" />
-    <line x1="0" y1="29.5" x2="395" y2="29.5" stroke="#21262d" stroke-width="1" />
-    <text x="14" y="19" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#8b949e">[3]</text>
-    <text x="41" y="19" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#f0f6fc">go-app</text>
-    <text x="381" y="19" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#58a6ff">TEMPLATE</text>
+  <g clip-path="url(#btc-2)">
+    <rect x="0" y="0" width="394" height="142" fill="#131924" />
+    <rect x="0" y="0" width="394" height="142" fill="url(#btg-2)" />
 
-    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Layered Go REST starter: handlers, services,</text>
-    <text x="16" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">middleware chains &amp; PostgreSQL migrations.</text>
+    <!-- Squircle icon badge -->
+    <rect x="17" y="14" width="32" height="32" rx="9" fill="#1b2435" stroke="#34d399" stroke-width="1.1" />
+    <rect x="25" y="23" width="16" height="3.5" rx="1.2" fill="#34d399" /><rect x="25" y="28.5" width="16" height="3.5" rx="1.2" fill="#34d399" opacity="0.72" /><rect x="25" y="34" width="11" height="3.5" rx="1.2" fill="#34d399" opacity="0.48" />
 
-    <circle cx="20" cy="95" r="3.8" fill="#58a6ff" />
-    <text x="30" y="99" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" fill="#8b949e">Go · PostgreSQL · Makefile</text>
-    <text x="381" y="99" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#8b949e">↗</text>
+    <text x="60" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#f8fafc">go-app</text>
+    <text x="60" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#34d399">API TEMPLATE</text>
+    <text x="376" y="32" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#8c9cb5">↗</text>
+
+    <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#cbd5e1">Layered Go REST API starter with clean handlers,</text>
+    <text x="18" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#8c9cb5">services, middleware chains &amp; Postgres migrations.</text>
+
+    <rect x="18" y="109" width="248" height="22" rx="11" fill="#1b2435" />
+    <circle cx="30" cy="120" r="3" fill="#34d399" />
+    <text x="39" y="124" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#cbd5e1">Go · PostgreSQL · REST</text>
   </g>
-  <rect x="0.5" y="0.5" width="394" height="113" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="393" height="141" rx="16" fill="none" stroke="#263348" stroke-width="1.1" />
 </svg>
