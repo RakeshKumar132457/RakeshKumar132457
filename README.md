@@ -1,41 +1,86 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/nvim-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/nvim-light.svg" />
-  <img alt="Neovim buffer showing Rakesh Kumar's engineer profile in Go" src="./assets/nvim-light.svg" width="100%" />
-</picture>
-
 <p align="center">
-  <a href="https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf"><strong>Resume</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/rakeshkumar1324"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:rakesh.kumar.132457@gmail.com"><strong>rakesh.kumar.132457@gmail.com</strong></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nvim-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/nvim-light.svg" />
+    <img alt="Neovim buffer showing Rakesh Kumar's engineer profile in Go" src="./assets/nvim-light.svg" width="720" />
+  </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
-  <img alt="Backend architecture flow: Client to API/GraphQL to Pub/Sub to DB/Cache" src="./assets/pipeline-light.svg" width="100%" />
-</picture>
+<p align="center">
+  <a href="https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-resume-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-resume-light.svg" />
+      <img alt="Resume" src="./assets/pill-resume-light.svg" height="32" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rakeshkumar1324">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/pill-linkedin-light.svg" height="32" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:rakesh.kumar.132457@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" />
+      <img alt="Email" src="./assets/pill-email-light.svg" height="32" />
+    </picture>
+  </a>
+</p>
 
-### `:systems` · Shipped in Production
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+    <img alt="Backend architecture flow: Client to API/GraphQL to Pub/Sub to DB/Cache" src="./assets/pipeline-light.svg" width="720" />
+  </picture>
+</p>
 
-Most of my day-to-day work lives in private production codebases:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+    <img alt="Production engineering metrics: 40,000+ active users, 13,700+ monthly PDFs under 5s, 97% Pub/Sub delivery under 3 minutes, and 1M+ grid records with RBAC security" src="./assets/metrics-light.svg" width="720" />
+  </picture>
+</p>
 
-| System | Scale &amp; Outcome |
-| :--- | :--- |
-| **Multi-Tier Evaluation Engine** | 5-tier hierarchical approval workflow for **40,000+ agents** — cut evaluation time **80%** and final approval **95%**. |
-| **Document Microservice** | Template-driven PDF service handling **13,700+ monthly reports/invoices** — dropped latency from **15–20s → <5s**. |
-| **Event-Driven Notifications** | Targeted messaging on **Google Pub/Sub + Cloud Scheduler** across 50+ segments — **97% delivered under 3 min** at peak. |
-| **RBAC &amp; Security Platform** | Role/permission middleware cutting unauthorized attempts **75%**, plus an interactive **OWASP Top 10** lab (**4.7/5**, 150+ devs). |
-| **High-Volume Data &amp; Maps** | Tuned **agGrid** for **1M+ records** (−27% load time) and **ArcGIS** rendering for **10,000+ daily users**. |
-
-### `:buffers` · Open Source &amp; Local Tools
-
-- **[`clipforge`](https://github.com/RakeshKumar132457/clipforge)** — Single-binary **Go + FFmpeg** video CLI (`trim`, `merge`, `compress`, `gif`, `audio`, `thumb`) with an optional embedded local studio (`clipforge serve`).
-- **[`dotfiles`](https://github.com/RakeshKumar132457/dotfiles)** — Distro-independent **Neovim 0.12+**, tmux, Zellij, Zsh, and `clangd` workstation managed via GNU Stow with automatic LSP/plugin bootstrapping.
-- **[`go-app`](https://github.com/RakeshKumar132457/go-app)** — Layered **Go + PostgreSQL** API starter with composable middleware chains and SQL migrations.
-- **[`quiz-drive`](https://github.com/RakeshKumar132457/quiz-drive)** — Modular **TypeScript + Vite** car-racing quiz app with Chart.js analytics.
+<p align="center">
+  <a href="https://github.com/RakeshKumar132457/clipforge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-clipforge-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-clipforge-light.svg" />
+      <img alt="clipforge — Go + FFmpeg single-binary video CLI and local studio" src="./assets/card-clipforge-light.svg" width="354" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/RakeshKumar132457/dotfiles">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dotfiles-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dotfiles-light.svg" />
+      <img alt="dotfiles — Distro-independent Neovim 0.12+, tmux, Zsh, Zellij and clangd setup" src="./assets/card-dotfiles-light.svg" width="354" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://github.com/RakeshKumar132457/go-app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-goapp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-goapp-light.svg" />
+      <img alt="go-app — Layered Go REST starter with middleware chains and PostgreSQL migrations" src="./assets/card-goapp-light.svg" width="354" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/RakeshKumar132457/quiz-drive">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-quizdrive-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-quizdrive-light.svg" />
+      <img alt="quiz-drive — Modular TypeScript car-racing quiz app with Chart.js reporting" src="./assets/card-quizdrive-light.svg" width="354" />
+    </picture>
+  </a>
+</p>
 
 <details>
 <summary><strong><code>:checkhealth</code> — Full Toolbox</strong></summary>
