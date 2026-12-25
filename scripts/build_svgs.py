@@ -62,36 +62,53 @@ def build_pill(key: str, label: str, width: int, t: dict) -> str:
 '''
 
 
-def build_metrics(mode: str, t: dict) -> str:
-    # 2x2 bento grid inside 720x172: tiles are 354x80 with 12px gap
+def build_craft_bento(mode: str, t: dict) -> str:
+    # 2x2 visual engineering focus & stack bento inside 720x176 (tiles: 354x82, 12px gap)
     tiles = [
         {
             "x": 0, "y": 0, "accent": t["blue"],
-            "tag": "WORKFLOW ENGINE",
-            "stat": "40,000+", "unit": "active users",
-            "desc": "5-tier approvals · -80% review time",
-            "fill_w": 244, "delay": "0.1s",
+            "tag": "01 · BACKEND & APIS",
+            "headline": "Go · Node · NestJS",
+            "desc": "REST, GraphQL, RBAC & microservices",
+            # Subtle stacked server icon (top-right corner)
+            "icon": f'<rect x="319" y="14" width="18" height="7" rx="2" stroke="{t["blue"]}" stroke-width="1.3" />'
+                    f'<rect x="319" y="24" width="18" height="7" rx="2" stroke="{t["blue"]}" stroke-width="1.3" opacity="0.65" />'
+                    f'<circle cx="323" cy="17.5" r="1" fill="{t["blue"]}" />'
+                    f'<circle cx="323" cy="27.5" r="1" fill="{t["blue"]}" opacity="0.65" />',
+            "fill_w": 240,
         },
         {
-            "x": 366, "y": 0, "accent": t["green"],
-            "tag": "PDF MICROSERVICE",
-            "stat": "13,700+", "unit": "docs / month",
-            "desc": "Template engine · 15–20s → <5s latency",
-            "fill_w": 266, "delay": "0.22s",
+            "x": 366, "y": 0, "accent": t["teal"],
+            "tag": "02 · SYSTEMS & CLI",
+            "headline": "C · Rust · FFmpeg",
+            "desc": "Single-binary CLIs & low-level tooling",
+            # Subtle terminal prompt icon
+            "icon": f'<rect x="318" y="14" width="20" height="16" rx="3" stroke="{t["teal"]}" stroke-width="1.3" />'
+                    f'<path d="M 323 19.5 L 326.5 22 L 323 24.5" stroke="{t["teal"]}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />'
+                    f'<line x1="329" y1="24.5" x2="334" y2="24.5" stroke="{t["teal"]}" stroke-width="1.4" stroke-linecap="round" />',
+            "fill_w": 216,
         },
         {
-            "x": 0, "y": 92, "accent": t["purple"],
-            "tag": "PUB/SUB ALERTS",
-            "stat": "97%", "unit": "under 3 min",
-            "desc": "Event-driven alerts · 50+ target segments",
-            "fill_w": 292, "delay": "0.34s",
+            "x": 0, "y": 94, "accent": t["purple"],
+            "tag": "03 · DATA & EVENTS",
+            "headline": "Postgres · Redis · GCP",
+            "desc": "MySQL, MongoDB, SQLite & Pub/Sub queues",
+            # Subtle database cylinder icon
+            "icon": f'<ellipse cx="328" cy="17" rx="8.5" ry="3.2" stroke="{t["purple"]}" stroke-width="1.3" />'
+                    f'<path d="M 319.5 17 V 27 C 319.5 28.8 323.3 30.2 328 30.2 C 332.7 30.2 336.5 28.8 336.5 27 V 17" stroke="{t["purple"]}" stroke-width="1.3" />'
+                    f'<path d="M 319.5 22 C 319.5 23.8 323.3 25.2 328 25.2 C 332.7 25.2 336.5 23.8 336.5 22" stroke="{t["purple"]}" stroke-width="1.1" opacity="0.65" />',
+            "fill_w": 264,
         },
         {
-            "x": 366, "y": 92, "accent": t["amber"],
-            "tag": "DATA & SECURITY",
-            "stat": "1M+", "unit": "grid records",
-            "desc": "RBAC (-75% unauth) · OWASP lab (4.7/5)",
-            "fill_w": 254, "delay": "0.46s",
+            "x": 366, "y": 94, "accent": t["green"],
+            "tag": "04 · WORKSPACE & WEB",
+            "headline": "Neovim · React · Docker",
+            "desc": "TypeScript, Next.js, tmux, Zsh & Stow",
+            # Subtle tmux split-pane icon
+            "icon": f'<rect x="318" y="14" width="20" height="16" rx="3" stroke="{t["green"]}" stroke-width="1.3" />'
+                    f'<line x1="327" y1="14" x2="327" y2="30" stroke="{t["green"]}" stroke-width="1.2" opacity="0.75" />'
+                    f'<line x1="327" y1="22" x2="338" y2="22" stroke="{t["green"]}" stroke-width="1.2" opacity="0.75" />',
+            "fill_w": 252,
         },
     ]
 
@@ -99,36 +116,36 @@ def build_metrics(mode: str, t: dict) -> str:
     for idx, tile in enumerate(tiles, 1):
         tx, ty = tile["x"], tile["y"]
         blocks.append(f'''  <g transform="translate({tx}, {ty})">
-    <rect x="0.5" y="0.5" width="353" height="79" rx="10" fill="{t["surface"]}" stroke="{t["border"]}" stroke-width="1" />
-    <rect x="14" y="13" width="3" height="54" rx="1.5" fill="{tile["accent"]}" />
-    <text x="28" y="23" class="mono tag" fill="{t["muted"]}">{html.escape(tile["tag"])}</text>
-    <text x="28" y="47" class="sans stat" fill="{t["fg"]}">{html.escape(tile["stat"])}<tspan class="mono unit" fill="{tile["accent"]}">  {html.escape(tile["unit"])}</tspan></text>
-    <text x="28" y="64" class="sans desc" fill="{t["muted"]}">{html.escape(tile["desc"])}</text>
-    <rect x="28" y="71" width="308" height="2.5" rx="1.25" fill="{t["bar_track"]}" />
-    <rect x="28" y="71" width="{tile["fill_w"]}" height="2.5" rx="1.25" fill="{tile["accent"]}" opacity="0.85" class="bar b{idx}" />
+    <rect x="0.5" y="0.5" width="353" height="81" rx="10" fill="{t["surface"]}" stroke="{t["border"]}" stroke-width="1" />
+    <rect x="14" y="14" width="3" height="54" rx="1.5" fill="{tile["accent"]}" />
+    {tile["icon"]}
+    <text x="28" y="24" class="mono tag" fill="{tile["accent"]}">{html.escape(tile["tag"])}</text>
+    <text x="28" y="47" class="mono head" fill="{t["fg"]}">{html.escape(tile["headline"])}</text>
+    <text x="28" y="65" class="sans desc" fill="{t["muted"]}">{html.escape(tile["desc"])}</text>
+    <rect x="28" y="73" width="310" height="2" rx="1" fill="{t["bar_track"]}" />
+    <rect x="28" y="73" width="{tile["fill_w"]}" height="2" rx="1" fill="{tile["accent"]}" opacity="0.8" class="bar b{idx}" />
   </g>''')
 
-    return f'''<svg width="720" height="172" viewBox="0 0 720 172" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Production engineering metrics: 40,000+ users, 13,700+ monthly PDFs under 5s, 97% Pub/Sub delivery under 3 minutes, and 1M+ row grids with RBAC security">
+    return f'''<svg width="720" height="176" viewBox="0 0 720 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering focus and stack: Backend and APIs (Go, Node, NestJS), Systems and CLI (C, Rust, FFmpeg), Data and Events (Postgres, Redis, GCP), Workspace and Web (Neovim, React, Docker)">
   <style>
     .mono {{ font-family: {MONO}; }}
     .sans {{ font-family: {SANS}; }}
     .tag  {{ font-size: 10px; font-weight: 700; letter-spacing: 0.7px; }}
-    .stat {{ font-size: 21px; font-weight: 700; letter-spacing: -0.4px; }}
-    .unit {{ font-size: 11.5px; font-weight: 700; letter-spacing: 0; }}
-    .desc {{ font-size: 11.5px; font-weight: 400; }}
+    .head {{ font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }}
+    .desc {{ font-size: 12px; font-weight: 400; }}
 
     @keyframes grow {{
-      from {{ transform: scaleX(0); opacity: 0.3; }}
-      to   {{ transform: scaleX(1); opacity: 0.85; }}
+      from {{ transform: scaleX(0); opacity: 0.25; }}
+      to   {{ transform: scaleX(1); opacity: 0.8; }}
     }}
     .bar {{ transform-box: fill-box; transform-origin: left center; }}
-    .b1 {{ animation: grow 0.7s ease-out 0.1s both; }}
-    .b2 {{ animation: grow 0.7s ease-out 0.22s both; }}
-    .b3 {{ animation: grow 0.7s ease-out 0.34s both; }}
-    .b4 {{ animation: grow 0.7s ease-out 0.46s both; }}
+    .b1 {{ animation: grow 0.65s ease-out 0.08s both; }}
+    .b2 {{ animation: grow 0.65s ease-out 0.18s both; }}
+    .b3 {{ animation: grow 0.65s ease-out 0.28s both; }}
+    .b4 {{ animation: grow 0.65s ease-out 0.38s both; }}
 
     @media (prefers-reduced-motion: reduce) {{
-      .b1, .b2, .b3, .b4 {{ animation: none !important; transform: none !important; opacity: 0.85 !important; }}
+      .b1, .b2, .b3, .b4 {{ animation: none !important; transform: none !important; opacity: 0.8 !important; }}
     }}
   </style>
 {chr(10).join(blocks)}
@@ -182,10 +199,10 @@ def main() -> None:
             ET.fromstring(svg)
             (ASSETS / f"pill-{slug}-{mode}.svg").write_text(svg, encoding="utf-8")
 
-        # Metrics 2x2 bento
-        metrics_svg = build_metrics(mode, t)
-        ET.fromstring(metrics_svg)
-        (ASSETS / f"metrics-{mode}.svg").write_text(metrics_svg, encoding="utf-8")
+        # Engineering Focus & Stack 2x2 bento
+        craft_svg = build_craft_bento(mode, t)
+        ET.fromstring(craft_svg)
+        (ASSETS / f"craft-{mode}.svg").write_text(craft_svg, encoding="utf-8")
 
         # 4 clickable repo buffer cards
         cards = [
@@ -224,7 +241,7 @@ def main() -> None:
             ET.fromstring(svg)
             (ASSETS / f"card-{slug}-{mode}.svg").write_text(svg, encoding="utf-8")
 
-    print("Generated all dark/light pills, telemetry bento, and repo cards!")
+    print("Generated all dark/light pills, focus & stack bento, and repo cards!")
 
 
 if __name__ == "__main__":

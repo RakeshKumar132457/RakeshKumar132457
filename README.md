@@ -42,9 +42,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="Production engineering metrics: 40,000+ active users, 13,700+ monthly PDFs under 5s, 97% Pub/Sub delivery under 3 minutes, and 1M+ grid records with RBAC security" src="./assets/metrics-light.svg" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/craft-light.svg" />
+    <img alt="Engineering focus and stack: Backend and APIs (Go, Node, NestJS), Systems and CLI (C, Rust, FFmpeg), Data and Events (Postgres, Redis, GCP), Workspace and Web (Neovim, React, Docker)" src="./assets/craft-light.svg" width="720" />
   </picture>
 </p>
 
