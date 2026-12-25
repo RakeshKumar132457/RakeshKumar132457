@@ -1,39 +1,45 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Rakesh Kumar — Software Engineer · Backend &amp; Developer Tooling" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nvim-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/nvim-light.svg" />
+  <img alt="Neovim buffer showing Rakesh Kumar's engineer profile in Go" src="./assets/nvim-light.svg" width="100%" />
 </picture>
 
-Software engineer focused on **backend systems**, **developer tooling**, and **full-stack web applications**. I care about clear architectures, fast local feedback loops, and tools that work cleanly out of the box.
+<p align="center">
+  <a href="https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf"><strong>Resume</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/rakeshkumar1324"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:rakesh.kumar.132457@gmail.com"><strong>rakesh.kumar.132457@gmail.com</strong></a>
+</p>
 
-Alongside day-to-day engineering work in private repositories, I use this space for personal CLI utilities, backend templates, web experiments, and my reproducible Linux setup.
+### Shipped in Production
 
-[Resume](https://github.com/RakeshKumar132457/resume/blob/main/Rakesh_Kumar_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rakeshkumar1324) &nbsp;·&nbsp; [rakesh.kumar.132457@gmail.com](mailto:rakesh.kumar.132457@gmail.com)
+Most of my day-to-day work lives in private repos across **CarDekho**, **Mindtree**, and **KloudGin**:
 
----
-
-### Selected Work
-
-- **[clipforge](https://github.com/RakeshKumar132457/clipforge)** — `Go` `FFmpeg` `SQLite` `OpenAPI` `Docker`<br />
-  Single-binary video utility CLI and optional local web studio (`clipforge serve`). Handles trimming, merging, Discord/WhatsApp/720p compression presets, 2-pass palette GIFs, audio extraction, thumbnails, expiring local share pages, and an embedded Swagger UI.
-
-- **[go-app](https://github.com/RakeshKumar132457/go-app)** — `Go` `PostgreSQL` `Makefile`<br />
-  Layered Go REST API template organized around handlers, services, repositories, composable middleware chains, PostgreSQL migrations, and a `Makefile` dev/test workflow.
-
-- **[quiz-drive](https://github.com/RakeshKumar132457/quiz-drive)** — `TypeScript` `Vite` `Chart.js`<br />
-  Modular TypeScript browser app pairing an interactive car-racing quiz game with a configurable Chart.js reporting and CSV export module.
-
-- **[dotfiles](https://github.com/RakeshKumar132457/dotfiles)** — `Lua` `Neovim` `Zsh` `tmux` `GNU Stow`<br />
-  Distro-independent Linux terminal and editor environment managed with GNU Stow — Neovim 0.12+, Zsh, tmux, Zellij, Starship, Kitty/WezTerm, and `clangd` with automatic first-run plugin and LSP bootstrapping.
-
----
-
-### Stack
-
-| Area | Technologies |
+| System | Impact |
 | :--- | :--- |
-| **Languages** | Go · TypeScript · JavaScript · C · Rust |
-| **Backend** | Node.js · NestJS · Express · REST · GraphQL |
-| **Frontend** | React · Next.js · Tailwind CSS · Vite |
-| **Data** | PostgreSQL · MySQL · MongoDB · SQLite · Redis |
-| **Infra & Tools** | Linux · Docker · Google Cloud · Git · Neovim · tmux |
+| **Multi-Tier Evaluation Engine** (`Journey`) | 5-tier approval workflow for **40,000+ financial agents** — cut evaluation time **80%** and final approval **95%**. |
+| **Document Microservice** | Template-driven PDF generation serving **13,700+ monthly reports/invoices** — dropped latency from **15–20s → <5s**. |
+| **Event-Driven Notifications** | Targeted delivery on **Google Pub/Sub + Cloud Scheduler** across 50+ segments — **97% delivered under 3 min** at peak. |
+| **RBAC & Security Platform** | Role/permission middleware cutting unauthorized attempts **75%**; built an interactive **OWASP Top 10** lab (**4.7/5**, 150+ devs). |
+| **High-Volume Data & Maps** | Tuned **agGrid** for **1M+ records** (−27% load time) and **ArcGIS** rendering for **10,000+ daily users**. |
+
+### Open Source & Local Tools
+
+- **[`clipforge`](https://github.com/RakeshKumar132457/clipforge)** — Single-binary **Go + FFmpeg** video CLI (`trim`, `merge`, `compress`, `gif`, `audio`, `thumb`) with an optional embedded local studio (`clipforge serve`).
+- **[`dotfiles`](https://github.com/RakeshKumar132457/dotfiles)** — Distro-independent **Neovim 0.12+**, tmux, Zellij, Zsh, and `clangd` workstation managed via GNU Stow with automatic LSP/plugin bootstrapping.
+- **[`go-app`](https://github.com/RakeshKumar132457/go-app)** — Layered **Go + PostgreSQL** API starter with composable middleware chains and migrations.
+- **[`quiz-drive`](https://github.com/RakeshKumar132457/quiz-drive)** — Modular **TypeScript + Vite** car-racing quiz game with Chart.js analytics.
+
+<details>
+<summary><strong>Full Toolbox &amp; Timeline</strong></summary>
+
+<br />
+
+- **Languages:** Go · TypeScript · JavaScript · C/C++ · Rust · Python · Java · SQL
+- **Backend:** Node.js · NestJS · Express · GraphQL · REST · Microservices
+- **Frontend:** React · Next.js · Angular · Tailwind CSS · Vite
+- **Data & Cloud:** PostgreSQL · MySQL · MongoDB · SQLite · Redis · GCP (Pub/Sub, Cloud Scheduler) · AWS (EC2, S3, QuickSight) · Docker
+- **Timeline:** Software Engineer @ **CarDekho** *(2022–Present)* → Engineer @ **Mindtree** *(2021–2022)* → Trainee @ **KloudGin** *(2020–2021)* → B.E. CS, Chandigarh University
+
+</details>
