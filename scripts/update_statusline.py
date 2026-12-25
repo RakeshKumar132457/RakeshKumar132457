@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update the Lualine `latest: <repo>` statusline inside assets/nvim-{dark,light}.svg."""
+"""Update the Lualine `latest: <repo>` statusline inside assets/workspace-{dark,light}.svg."""
 
 import argparse
 import html
@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SVG_FILES = [ROOT / "assets" / "nvim-dark.svg", ROOT / "assets" / "nvim-light.svg"]
+SVG_FILES = [ROOT / "assets" / "workspace-dark.svg", ROOT / "assets" / "workspace-light.svg"]
 DEFAULT_USER = "RakeshKumar132457"
 MAX_REPO_LEN = 18
 
