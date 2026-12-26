@@ -1,29 +1,23 @@
-<svg width="394" height="142" viewBox="0 0 394 142" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="clipforge: Single-binary Go video CLI for trimming, merging, compression presets, 2-pass GIFs &amp; local studio.">
+<svg width="394" height="138" viewBox="0 0 394 138" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="clipforge: Single-binary Go video CLI for trimming, merging, compression presets, 2-pass GIFs &amp; local studio.">
   <defs>
-    <clipPath id="btc-0"><rect x="0.5" y="0.5" width="393" height="141" rx="16" /></clipPath>
-    <radialGradient id="btg-0" cx="92%" cy="8%" r="55%">
-      <stop offset="0%" stop-color="#0369a1" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#f8fafd" stop-opacity="0" />
-    </radialGradient>
+    <clipPath id="swc-0"><rect x="0.5" y="0.5" width="393" height="137" rx="5" /></clipPath>
   </defs>
-  <g clip-path="url(#btc-0)">
-    <rect x="0" y="0" width="394" height="142" fill="#f8fafd" />
-    <rect x="0" y="0" width="394" height="142" fill="url(#btg-0)" />
+  <g clip-path="url(#swc-0)">
+    <rect x="0" y="0" width="394" height="138" fill="#ffffff" />
+    <rect x="0" y="0" width="394" height="3.5" fill="#c81e1e" />
 
-    <!-- Squircle icon badge -->
-    <rect x="17" y="14" width="32" height="32" rx="9" fill="#e8eef7" stroke="#0369a1" stroke-width="1.1" />
-    <polygon points="29,24 29,36 39,30" fill="#0369a1" />
+    <text x="18" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#c81e1e">01</text>
+    <text x="44" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#111214" letter-spacing="-0.3">clipforge</text>
+    <text x="376" y="33" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" fill="#5d636e" letter-spacing="0.9">VIDEO CLI</text>
 
-    <text x="60" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">clipforge</text>
-    <text x="60" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0369a1">CLI · STUDIO</text>
-    <text x="376" y="32" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#475569">↗</text>
+    <line x1="18" y1="47" x2="376" y2="47" stroke="#e3e1da" stroke-width="1" />
 
-    <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#283548">Single-binary Go video CLI for trimming, merging,</text>
-    <text x="18" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#475569">compression presets, 2-pass GIFs &amp; local studio.</text>
+    <text x="18" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.6" fill="#2c2f36">Single-binary Go video CLI for trimming, merging,</text>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.6" fill="#5d636e">compression presets, 2-pass GIFs &amp; local studio.</text>
 
-    <rect x="18" y="109" width="248" height="22" rx="11" fill="#e8eef7" />
-    <circle cx="30" cy="120" r="3" fill="#0369a1" />
-    <text x="39" y="124" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#283548">Go · FFmpeg · SQLite · Docker</text>
+    <line x1="18" y1="106" x2="376" y2="106" stroke="#e3e1da" stroke-width="1" />
+    <text x="18" y="124" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" fill="#5d636e">Go · FFmpeg · SQLite · Docker</text>
+    <text x="376" y="124" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#111214">↗</text>
   </g>
-  <rect x="0.5" y="0.5" width="393" height="141" rx="16" fill="none" stroke="#d6e0ee" stroke-width="1.1" />
+  <rect x="0.5" y="0.5" width="393" height="137" rx="5" fill="none" stroke="#d6d4cc" stroke-width="1" />
 </svg>

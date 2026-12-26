@@ -1,121 +1,83 @@
-<svg width="800" height="356" viewBox="0 0 800 356" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Kumar — Bento Aurora Product Showcase">
+<svg width="800" height="336" viewBox="0 0 800 336" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Kumar — Swiss Editorial Monograph">
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinRev  { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes breathe  { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-    .orb1 { transform-origin: 0px 0px; animation: spinSlow 18s linear infinite; }
-    .orb2 { transform-origin: 0px 0px; animation: spinRev 28s linear infinite; }
-    .dot  { animation: breathe 2.6s ease-in-out infinite; }
+    @keyframes orbit {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes orbitRev {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+    .dial-cw  { transform-origin: 0px 0px; animation: orbit 22s linear infinite; }
+    .dial-ccw { transform-origin: 0px 0px; animation: orbitRev 34s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .orb1, .orb2, .dot { animation: none !important; }
+      .dial-cw, .dial-ccw { animation: none !important; }
     }
   </style>
 
   <defs>
-    <clipPath id="bt-t1"><rect x="0.5" y="0.5" width="511" height="213" rx="16" /></clipPath>
-    <clipPath id="bt-t2"><rect x="524.5" y="0.5" width="275" height="213" rx="16" /></clipPath>
-    <radialGradient id="aur-a" cx="85%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24" />
-      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#131924" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="aur-b" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#131924" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="bt-stroke" x1="0" y1="0" x2="512" y2="214" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#263348" stop-opacity="1" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55" />
-    </linearGradient>
+    <clipPath id="sw-clip"><rect x="0.5" y="0.5" width="799" height="335" rx="6" /></clipPath>
   </defs>
 
-  <!-- TILE 1: Main Identity Bento Card (0..512, 0..214) -->
-  <g clip-path="url(#bt-t1)">
-    <rect x="0" y="0" width="512" height="214" fill="#131924" />
-    <rect x="0" y="0" width="512" height="214" fill="url(#aur-a)" />
+  <g clip-path="url(#sw-clip)">
+    <rect x="0" y="0" width="800" height="336" fill="#0d1117" />
 
-    <!-- Status pill -->
-    <rect x="26" y="24" width="296" height="26" rx="13" fill="#1b2435" stroke="#263348" stroke-width="1" />
-    <circle cx="40" cy="37" r="4" fill="#34d399" class="dot" />
-    <text x="52" y="41" class="sans" font-size="11.5" font-weight="600" fill="#cbd5e1">Full-Stack &amp; Backend Systems Engineer</text>
+    <!-- Signature Swiss top bar: bold vermilion bar on left, hairline across right -->
+    <rect x="0" y="0" width="232" height="5" fill="#ff4f38" />
+    <rect x="232" y="0" width="568" height="5" fill="#f4f5f7" opacity="0.16" />
 
-    <text x="26" y="102" class="sans" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-1">Rakesh Kumar</text>
-    <text x="26" y="133" class="sans" font-size="12.6" fill="#cbd5e1">Building resilient APIs, event pipelines &amp; single-binary CLI tools.</text>
-    <text x="26" y="154" class="sans" font-size="12.4" fill="#8c9cb5">Clean systems on Linux with Neovim 0.12, tmux &amp; GNU Stow.</text>
+    <!-- Top masthead header row -->
+    <text x="32" y="33" class="mono" font-size="10.2" font-weight="700" fill="#ff4f38" letter-spacing="1.4">MONOGRAPH 01</text>
+    <text x="400" y="33" text-anchor="middle" class="mono" font-size="10.2" fill="#8792a2" letter-spacing="1.2">FULL-STACK &amp; BACKEND SYSTEMS</text>
+    <text x="768" y="33" text-anchor="end" class="mono" font-size="10.2" fill="#8792a2">@RAKESHKUMAR132457</text>
+    <line x1="32" y1="47" x2="768" y2="47" stroke="#2a323e" stroke-width="1" />
 
-    <!-- Bottom clean metadata chips -->
-    <rect x="26" y="172" width="160" height="24" rx="7" fill="#1b2435" />
-    <text x="38" y="188" class="mono" font-size="10.8" fill="#818cf8" font-weight="700">@RakeshKumar132457</text>
+    <!-- Left monumental editorial typography -->
+    <text x="32" y="114" class="sans" font-size="54" font-weight="800" fill="#f4f5f7" letter-spacing="-1.5">Rakesh</text>
+    <text x="32" y="176" class="sans" font-size="54" font-weight="800" fill="#f4f5f7" letter-spacing="-1.5">Kumar<tspan fill="#ff4f38" dx="2">.</tspan></text>
 
-    <rect x="196" y="172" width="218" height="24" rx="7" fill="#1b2435" />
-    <text x="208" y="188" class="mono" font-size="10.8" fill="#38bdf8" font-weight="700">Shipping: clipforge (Go CLI)</text>
-  </g>
-  <rect x="0.5" y="0.5" width="511" height="213" rx="16" fill="none" stroke="url(#bt-stroke)" stroke-width="1.2" />
+    <!-- Crisp editorial statement -->
+    <text x="34" y="218" class="sans" font-size="14" font-weight="600" fill="#ced5df">Designing resilient APIs, distributed pipelines,</text>
+    <text x="34" y="239" class="sans" font-size="14" fill="#8792a2">and fast single-binary CLI tools — built cleanly on Linux.</text>
 
-  <!-- TILE 2: Orbiting Core Engine Radar (524..800, 0..214) -->
-  <g clip-path="url(#bt-t2)">
-    <rect x="524" y="0" width="276" height="214" fill="#131924" />
-    <rect x="524" y="0" width="276" height="214" fill="url(#aur-b)" />
-    <text x="544" y="29" class="mono" font-size="10" font-weight="700" fill="#8c9cb5" letter-spacing="1.1">CORE ENGINE</text>
-    <text x="780" y="29" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#38bdf8">LOCAL FIRST</text>
+    <!-- Bottom Swiss index footer -->
+    <line x1="32" y1="274" x2="484" y2="274" stroke="#232a35" stroke-width="1" />
+    <text x="34" y="298" class="mono" font-size="10.5" font-weight="700" fill="#f4f5f7">CRAFT</text>
+    <text x="86" y="298" class="mono" font-size="10.5" fill="#8792a2">Go · TypeScript · C/C++ · Rust · SQL</text>
+    <text x="34" y="316" class="mono" font-size="10.5" font-weight="700" fill="#f4f5f7">ENV</text>
+    <text x="86" y="316" class="mono" font-size="10.5" fill="#8792a2">Neovim 0.12 · tmux · Zsh · GNU Stow</text>
 
-    <g transform="translate(662, 118)">
-      <circle cx="0" cy="0" r="68" fill="none" stroke="#263348" stroke-width="1" stroke-dasharray="4 4" />
-      <circle cx="0" cy="0" r="46" fill="none" stroke="#263348" stroke-width="1" />
-      <!-- Outer slow orbit -->
-      <g class="orb2">
-        <circle cx="0" cy="-68" r="5" fill="#38bdf8" />
-        <circle cx="68" cy="0" r="4.5" fill="#34d399" />
-        <circle cx="-68" cy="0" r="4.5" fill="#fbbf24" />
+    <!-- Vertical Swiss grid divider -->
+    <line x1="510" y1="47" x2="510" y2="316" stroke="#2a323e" stroke-width="1" />
+
+    <!-- Right side: Bauhaus / Müller-Brockmann Kinetic Poster Geometry -->
+    <rect x="526" y="64" width="242" height="200" fill="#12171f" stroke="#232a35" stroke-width="1" />
+
+    <!-- Subtle Swiss grid hairlines inside poster box -->
+    <line x1="647" y1="64" x2="647" y2="264" stroke="#232a35" stroke-width="0.9" />
+    <line x1="526" y1="164" x2="768" y2="164" stroke="#232a35" stroke-width="0.9" />
+
+    <!-- Concentric geometric Swiss sculpture -->
+    <g transform="translate(647, 164)">
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#2a323e" stroke-width="1.2" />
+      <g class="dial-ccw">
+        <circle cx="0" cy="0" r="56" fill="none" stroke="#f4f5f7" stroke-width="1.6" stroke-dasharray="140 220" />
+        <circle cx="0" cy="-56" r="4" fill="#f4f5f7" />
       </g>
-      <!-- Inner orbit -->
-      <g class="orb1">
-        <circle cx="0" cy="-46" r="4" fill="#818cf8" />
-        <circle cx="0" cy="46" r="3.5" fill="#fb7185" />
+      <circle cx="0" cy="0" r="34" fill="#ff4f38" />
+      <circle cx="0" cy="0" r="14" fill="#0d1117" />
+      <g class="dial-cw">
+        <line x1="0" y1="0" x2="0" y2="-74" stroke="#f4f5f7" stroke-width="1.8" />
+        <circle cx="0" cy="-74" r="4.5" fill="#ff4f38" />
+        <rect x="-2.5" y="42" width="5" height="5" fill="#f4f5f7" />
       </g>
-      <!-- Center badge -->
-      <circle cx="0" cy="0" r="24" fill="#192231" stroke="#818cf8" stroke-width="1.5" />
-      <text x="0" y="5" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#f8fafc">RK</text>
     </g>
 
-    <!-- Corner language micro-labels -->
-    <text x="544" y="198" class="mono" font-size="10" font-weight="700" fill="#38bdf8">Go</text>
-    <text x="606" y="198" class="mono" font-size="10" font-weight="700" fill="#818cf8">TS</text>
-    <text x="662" y="198" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fbbf24">C/C++</text>
-    <text x="724" y="198" class="mono" font-size="10" font-weight="700" fill="#fb7185">Rust</text>
-    <text x="780" y="198" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34d399">SQL</text>
+    <!-- Right caption colophon -->
+    <text x="526" y="294" class="mono" font-size="10" font-weight="700" fill="#f4f5f7" letter-spacing="0.8">FIG. A — PRECISION &amp; CLARITY</text>
+    <text x="526" y="314" class="mono" font-size="10" fill="#8792a2">SHIPPING: clipforge (Go + FFmpeg)</text>
   </g>
-  <rect x="524.5" y="0.5" width="275" height="213" rx="16" fill="none" stroke="#263348" stroke-width="1.1" />
-
-  <!-- BOTTOM ROW: 3 Mini Bento Feature Tiles (y=226..356, h=130) -->
-  <!-- Tile 3: Backend & APIs -->
-  <rect x="0.5" y="226.5" width="257" height="129" rx="16" fill="#131924" stroke="#263348" stroke-width="1.1" />
-  <rect x="18" y="244" width="32" height="32" rx="9" fill="#1b2435" stroke="#818cf8" stroke-width="1.1" />
-  <rect x="25" y="252" width="18" height="4" rx="1.5" fill="#818cf8" />
-  <rect x="25" y="259" width="18" height="4" rx="1.5" fill="#818cf8" opacity="0.7" />
-  <rect x="25" y="266" width="12" height="4" rx="1.5" fill="#818cf8" opacity="0.45" />
-  <text x="60" y="265" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Backend &amp; APIs</text>
-  <text x="18" y="302" class="sans" font-size="12" fill="#cbd5e1">Go · Node.js · NestJS · Express</text>
-  <text x="18" y="322" class="sans" font-size="12" fill="#8c9cb5">GraphQL · REST · Queues · FFmpeg</text>
-
-  <!-- Tile 4: Modern Web -->
-  <rect x="270.5" y="226.5" width="259" height="129" rx="16" fill="#131924" stroke="#263348" stroke-width="1.1" />
-  <rect x="288" y="244" width="32" height="32" rx="9" fill="#1b2435" stroke="#38bdf8" stroke-width="1.1" />
-  <rect x="295" y="252" width="18" height="16" rx="2.5" fill="none" stroke="#38bdf8" stroke-width="1.5" />
-  <line x1="295" y1="257" x2="313" y2="257" stroke="#38bdf8" stroke-width="1.3" />
-  <text x="330" y="265" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Frontend &amp; Web</text>
-  <text x="288" y="302" class="sans" font-size="12" fill="#cbd5e1">TypeScript · React · Next.js</text>
-  <text x="288" y="322" class="sans" font-size="12" fill="#8c9cb5">Angular · Tailwind CSS · Vite</text>
-
-  <!-- Tile 5: Data & Cloud -->
-  <rect x="542.5" y="226.5" width="257" height="129" rx="16" fill="#131924" stroke="#263348" stroke-width="1.1" />
-  <rect x="560" y="244" width="32" height="32" rx="9" fill="#1b2435" stroke="#34d399" stroke-width="1.1" />
-  <polyline points="569,255 574,260 569,265" fill="none" stroke="#34d399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="577" y1="265" x2="584" y2="265" stroke="#34d399" stroke-width="1.7" stroke-linecap="round" />
-  <text x="602" y="265" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Data &amp; Systems</text>
-  <text x="560" y="302" class="sans" font-size="11.5" fill="#cbd5e1">Postgres · MySQL · Mongo · Redis</text>
-  <text x="560" y="322" class="sans" font-size="11.3" fill="#8c9cb5">SQLite · GCP · AWS · Docker · Linux</text>
+  <rect x="0.5" y="0.5" width="799" height="335" rx="6" fill="none" stroke="#2a323e" stroke-width="1" />
 </svg>

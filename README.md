@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Rakesh Kumar — Bento Aurora Showcase" src="./assets/hero-light.svg" width="800" />
+    <img alt="Rakesh Kumar — Swiss Editorial Monograph" src="./assets/hero-light.svg" width="800" />
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-resume-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-resume-light.svg" />
-      <img alt="Rakesh Kumar Resume PDF" src="./assets/link-resume-light.svg" height="40" />
+      <img alt="Rakesh Kumar Resume PDF" src="./assets/link-resume-light.svg" height="38" />
     </picture>
   </a>
   &nbsp;
@@ -19,7 +19,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
-      <img alt="Rakesh Kumar on LinkedIn" src="./assets/link-linkedin-light.svg" height="40" />
+      <img alt="Rakesh Kumar on LinkedIn" src="./assets/link-linkedin-light.svg" height="38" />
     </picture>
   </a>
   &nbsp;
@@ -27,7 +27,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg" />
-      <img alt="Email Rakesh Kumar" src="./assets/link-email-light.svg" height="40" />
+      <img alt="Email Rakesh Kumar" src="./assets/link-email-light.svg" height="38" />
     </picture>
   </a>
 </p>
